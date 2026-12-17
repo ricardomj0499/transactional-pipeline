@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(//c/Users/curio/Documents/finanzas-data/**)",
+      "Edit(//c/Users/curio/Documents/finanzas-data/**)",
+      "Read(./movimientos/**)",
+      "Edit(./movimientos/**)",
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./lake/**)",
+      "Read(./inbox/**)"
+    ]
+  }
+}

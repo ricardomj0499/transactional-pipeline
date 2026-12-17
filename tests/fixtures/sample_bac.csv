@@ -1,0 +1,29 @@
+Número de Clientes, Nombre, Producto, Moneda, Saldo Inicial, Saldo en Libros, Retenidos y Diferidos, Saldo Disponible, Fecha, STBGAV, STBUNC, Mensaje1, Mensaje2, Mensaje3, Mensaje4, Mensaje5, Mensaje6 
+1234567, PERSONA DE PRUEBA, CR00000000000000000001, USD, 500.00, 1025.86, 0.87, 1024.99, 31/03/2025, 0.00, 0.00, , , , , ,  
+
+Detalle de Estado Bancario
+Fecha de Transacción, Referencia de Transacción, Código de Transacción, Descripción de Transacción, Débito de Transacción, Crédito de Transacción, Balance de Transacción 
+01/03/2025, 100100000, CP, SUPER LAS PALMAS    \HEREDIA  , 25.50, 0.00, 474.50 
+01/03/2025, 100100248, CP, CAFE LA ESQUINA               , 4.75, 0.00, 469.75 
+03/03/2025, 100300000, CP, IVA -STREAMFLIX.COM\          , 1.30, 0.00, 468.45 
+03/03/2025, 100300000, CP, STREAMFLIX.COM\       LOS GATO, 9.99, 0.00, 458.46 
+05/03/2025, 400100001, TF, TEF A : 900000001             , 60.00, 0.00, 398.46 
+06/03/2025, 900100002, TS, SINPE MOVIL Pago_almuerzo_Ana , 8.40, 0.00, 390.06 
+08/03/2025, 100700000, CP, GASOLINERA CENTRAL  \HEREDIA  , 35.00, 0.00, 355.06 
+10/03/2025, 900200003, TF, Pago ICE Teléfono 80000000    , 15.00, 0.00, 340.06 
+14/03/2025, 10000001, PE, EMPRESA FICTICIA Marzo 2025   , 0.00, 1200.00, 1540.06 
+15/03/2025, 40001, TF, BAC Objetivos Viaje 2026      , 100.00, 0.00, 1440.06 
+15/03/2025, 40002, TF, BAC Objetivos Fondo emergenci , 50.00, 0.00, 1390.06 
+20/03/2025, 101900000, CP, SUPER LAS PALMAS    \HEREDIA  , 42.10, 0.00, 1347.96 
+20/03/2025, 101900000, CP, SUPER LAS PALMAS    \HEREDIA  , 42.10, 0.00, 1305.86 
+25/03/2025, 900300004, TF, Pago TARJETA CREDITO 1234     , 200.00, 0.00, 1105.86 
+28/03/2025, 900400005, TS, SINPE MOVIL Devolucion_Luis   , 0.00, 20.00, 1125.86 
+31/03/2025, 30001, TF, BAC Objetivos Viaje 2026      , 100.00, 0.00, 1025.86 
+
+Resumen de Estado Bancario
+Código Transacción Totales , Cantidad Débitos Totales, Montos Débitos Totales, Cantidad Créditos Totales, Montos Créditos Totales 
+CP, 7, 160.74, 0, 0.00 
+TF, 6, 525.00, 0, 0.00 
+TS, 1, 8.40, 1, 20.00 
+PE, 0, 0.00, 1, 1200.00 
+Total, 14, 694.14, 2, 1220.00 
